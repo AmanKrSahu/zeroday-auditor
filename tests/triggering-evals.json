@@ -1,0 +1,30 @@
+{
+  "description": "Skill-triggering eval set for ZeroDay Auditor. `should_trigger` = whether ANY zeroday skill should fire; `expected_skill` = which one should win. Negatives are near-misses (share keywords but need a fix/implementation, not an audit). Use with skill-creator's description optimizer, or as a manual review checklist.",
+  "evals": [
+    { "query": "can you do a full engineering audit of this repo and tell me if it's production ready? cover security, performance, the whole lot", "should_trigger": true, "expected_skill": "zeroday-auditor" },
+    { "query": "review the entire codebase and find everything wrong with it", "should_trigger": true, "expected_skill": "zeroday-auditor" },
+    { "query": "we're about to raise a seed round and the investors want a technical due diligence report on our backend", "should_trigger": true, "expected_skill": "zeroday-auditor" },
+    { "query": "do a security audit of this api, i'm worried about auth and injection", "should_trigger": true, "expected_skill": "security-audit" },
+    { "query": "pentest my express app — look for OWASP top 10 issues, CSRF, IDOR, that kind of thing", "should_trigger": true, "expected_skill": "security-audit" },
+    { "query": "is my JWT and session handling secure? review it for me", "should_trigger": true, "expected_skill": "security-audit" },
+    { "query": "the app feels slow under load, can you audit performance and find N+1 queries or missing indexes", "should_trigger": true, "expected_skill": "performance-audit" },
+    { "query": "profile the backend and tell me the highest-ROI optimizations, our prisma queries seem heavy", "should_trigger": true, "expected_skill": "performance-audit" },
+    { "query": "review our architecture — is the layering sound and will it scale? map the dependencies", "should_trigger": true, "expected_skill": "architecture-review" },
+    { "query": "assess the system design and coupling between modules, i think we have circular deps", "should_trigger": true, "expected_skill": "architecture-review" },
+    { "query": "review code quality and maintainability, find the code smells and dead code and tell me if we have enough tests", "should_trigger": true, "expected_skill": "code-quality-review" },
+    { "query": "is this codebase clean? check SOLID and DRY and point out refactoring opportunities", "should_trigger": true, "expected_skill": "code-quality-review" },
+    { "query": "audit our dependencies — what's outdated or vulnerable and should we upgrade to the next major of express", "should_trigger": true, "expected_skill": "modernization-audit" },
+    { "query": "help me modernize this service and assess cloud readiness, and where could we sensibly add AI", "should_trigger": true, "expected_skill": "modernization-audit" },
+
+    { "query": "write a function that validates a JWT and returns the decoded payload", "should_trigger": false, "expected_skill": null },
+    { "query": "i found a SQL injection in the login handler, can you fix it", "should_trigger": false, "expected_skill": null },
+    { "query": "add an index to the sessions table on user_id", "should_trigger": false, "expected_skill": null },
+    { "query": "refactor this one controller to be cleaner, it's 300 lines", "should_trigger": false, "expected_skill": null },
+    { "query": "upgrade express from 4 to 5 in this project and fix the breakages", "should_trigger": false, "expected_skill": null },
+    { "query": "explain how our authentication flow works", "should_trigger": false, "expected_skill": null },
+    { "query": "generate a security report for the audit log feature we just shipped to compliance", "should_trigger": false, "expected_skill": null },
+    { "query": "set up a CI pipeline that runs our tests on every push", "should_trigger": false, "expected_skill": null },
+    { "query": "write unit tests for the payment service", "should_trigger": false, "expected_skill": null },
+    { "query": "what's the best architecture for a new notifications microservice we're planning", "should_trigger": false, "expected_skill": null }
+  ]
+}
