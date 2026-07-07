@@ -1,0 +1,18 @@
+{
+  "name": "zeroday-auditor-dev",
+  "description": "Development marketplace for the ZeroDay Auditor engineering-audit plugin",
+  "owner": {
+    "name": "Aman Kumar Sahu"
+  },
+  "plugins": [
+    {
+      "name": "zeroday-auditor",
+      "description": "ZeroDay Auditor — enterprise-grade multi-specialist engineering audit producing a production-readiness report.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Aman Kumar Sahu"
+      }
+    }
+  ]
+}
